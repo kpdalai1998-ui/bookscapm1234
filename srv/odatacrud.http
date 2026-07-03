@@ -1,0 +1,35 @@
+GET  http://localhost:4004/odata/v4/library-srv/
+
+### we must have to do comments after a specific crud operation.
+GET  http://localhost:4004/odata/v4/library-srv/BooksSet(550e8400-e29b-41d4-a716-446655440000)
+
+###
+GET http://localhost:4004/odata/v4/library-srv/BooksSet
+
+###
+POST http://localhost:4004/odata/v4/library-srv/BooksSet
+Content-Type: application/json
+
+{   
+"title": "The Silent Algorithms",
+  "author": "Anika Sharma",
+  "price": -499.99,
+  "publishedDate": "2022-11-15",
+  "digitalCopyAvailable": true
+}
+
+###
+PUT http://localhost:4004/odata/v4/library-srv/BooksSet(1dddc7f0-05ee-4ef5-82dc-b9397ebcb89f)
+Content-Type: application/json
+
+{   
+"title": "The Silent Algorithms123",
+  "author": "Anika Sharma",
+  "price": 444.44,
+  "publishedDate": "2022-11-15",
+  "digitalCopyAvailable": true
+}
+
+###
+DELETE http://localhost:4004/odata/v4/library-srv/BooksSet(4446b6f2-a772-4c43-8336-3f66fd58a0d8)
+

@@ -1,0 +1,6 @@
+ID,title,author,price,publishedDate,digitalCopyAvailable
+550e8400-e29b-41d4-a716-446655440000,The Great Gatsby,F. Scott Fitzgerald,10.99,1925-04-10,true
+550e8400-e29b-41d4-a716-446655440001,To Kill a Mockingbird,Harper Lee,12.50,1960-07-11,false
+550e8400-e29b-41d4-a716-446655440002,1984,George Orwell,15.00,1949-06-08,true
+550e8400-e29b-41d4-a716-446655440003,Harry Potter and the Sorcerer's Stone,J.K. Rowling,20.00,1997-06-26,true
+550e8400-e29b-41d4-a716-446655440004,The Alchemist,Paulo Coelho,9.75,1988-04-01,false
