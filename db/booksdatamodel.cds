@@ -8,3 +8,8 @@ entity Books {
     publishedDate : Date;
     digitalCopyAvailable: Boolean;
 }
+
+entity Library{
+    key LibID: UUID;
+    totalBooks: Integer;
+}
